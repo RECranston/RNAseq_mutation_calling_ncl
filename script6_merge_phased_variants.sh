@@ -16,7 +16,7 @@
 [ $# -ne 3 ] && { echo -en \
 "\nRuth Cranston 2026\n\n
 *** Script to merge phased Mutect2 records into minimal compound variants.
-Sits between script5 (variant calling) and script6 (RNA editing filter).
+Sits between script5 (variant calling) and script7 (RNA editing filter).
 Runs in current directory. Input dir is location of PASS-filtered VCFs (script5 output).
 Output directory is created.
 <sample sheet> <input dir (relative)> <output dir (relative)>
