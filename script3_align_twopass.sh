@@ -2,7 +2,7 @@
 #SBATCH --account=XXXXX
 #SBATCH --partition=default_free
 #SBATCH --mem=100G
-#SBATCH --time=23:00:00
+#SBATCH --time=48:00:00
 #SBATCH --cpus-per-task=8
 #SBATCH --job-name=align
 #SBATCH --output=logs/star_%A_%a.out
