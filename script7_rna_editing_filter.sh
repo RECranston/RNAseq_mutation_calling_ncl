@@ -52,7 +52,7 @@ FILE2=$(echo $LINE | awk '{print $3}')
 echo "Processing sample: ${SAMPLE_ID}"
 echo "Task ID: ${SLURM_ARRAY_TASK_ID}"
 
-# Convert to exclude known RNA editing sites
+# Remove variants overlapping known RNA editing sites (REDIportal)
 bedtools intersect \
     -a ${INPUT_DIR}${SAMPLE_ID}_tumor_filtered_PASS_merged.vcf.gz \
     -b ${REFERENCE_DIR}/REDIportal_${ASSEMBLY}.bed \
