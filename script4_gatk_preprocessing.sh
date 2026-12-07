@@ -2,7 +2,7 @@
 #SBATCH --account=XXXXX
 #SBATCH --partition=default_free
 #SBATCH --mem=100G
-#SBATCH --time=23:00:00
+#SBATCH --time=48:00:00
 #SBATCH --cpus-per-task=8
 #SBATCH --job-name=gatk_preprocess
 #SBATCH --output=logs/gatk_preprocess_%A_%a.out
@@ -22,16 +22,15 @@ example run: sbatch ./script4_gatk_preprocessing.sh sample_sheet.txt star_output
 # Set variables
 BASE_DIR="$PWD"
 ASSEMBLY="GRCh37"
-STAR_INDEX_DIR=${BASE_DIR}/"STAR_indexes/STAR_GRCh38"
 STAR_INDEX_DIR=${BASE_DIR}/STAR_indexes/STAR_${ASSEMBLY}
 REFERENCE_DIR=${BASE_DIR}/References/${ASSEMBLY}
 TMPDIR=${BASE_DIR}/tmp
 
 SAMPLE_SHEET=$1
 OUTPUT_DIR=${BASE_DIR}/$3
-STAR_DIR=${BASE_DIR}/$2
-PASS1_DIR=${STAR_DIR}"PASS1/"
-PASS2_DIR=${STAR_DIR}"PASS2/"
+INPUT_DIR=${BASE_DIR}/$2
+PASS1_DIR=${INPUT_DIR}"PASS1/"
+PASS2_DIR=${INPUT_DIR}"PASS2/"
 
 # Load modules
 echo -en " * Loading modules...\n"
