@@ -30,10 +30,10 @@ INPUT_DIR=${BASE_DIR}/$2
 OUTPUT_DIR=${BASE_DIR}/$3
 REFERENCE_DIR=${BASE_DIR}/References/${ASSEMBLY}
 
-# Max bp span (first to last record) allowed within a PID group before merging.
-# Matches GATK's own default phasing distance. Lower this (e.g. to 10-20) if you
-# want to only merge tightly-clustered indels and leave more distant phased
-# substitutions annotated separately.
+# Max bp span (first to last record POS) allowed within a group of strictly
+# adjacent phased records (same PID) for them to be merged into one record.
+# Groups spanning more than this are left as separate records.
+# Passed to the Python merge step via --max-span, overriding its built-in default of 100.
 MAX_PHASED_SPAN=10
 
 # Load modules 
