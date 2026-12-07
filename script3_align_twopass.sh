@@ -33,8 +33,9 @@ OUTPUT_DIR=${BASE_DIR}/$3
 PASS1_DIR=${OUTPUT_DIR}"PASS1/"
 PASS2_DIR=${OUTPUT_DIR}"PASS2/"
 
-# Set this to PAIRED_END or SINGLE_ENDED
-FORMAT=SINGLE_ENDED
+# Set if paired end or single ended (PAIRED_END/SINGLE_ENDED)
+# Must match the FORMAT setting in script2_trimming.sh and script3_align_twopass.sh
+FORMAT=PAIRED_END
 
 # Load modules
 echo -en " * Loading modules...\n"
