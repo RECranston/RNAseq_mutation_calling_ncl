@@ -14,7 +14,7 @@
 [ $# -ne 3 ] && { echo -en \
 "\nRuth Cranston 2026\n\n
 *** Script to run rna editing filter jobs on a list of sample ids from the original fastq file sample sheet [sample name] [fastq1] [fastq2] (tab delimited sheet). 
-Runs in current directory. Input dir is location of mutect2 called and filtered files. Output directory is created.
+Runs in current directory. Input dir is location of phased-merged VCFs (script6 output). Output directory is created.
 <sample sheet> <input dir (relative)> <output dir (relative)>
 example run: sbatch ./script7_rna_editing_filter.sh sample_sheet.txt output_merged_phased/ output_rnaed_filtering/ *** \n\n" ; exit 1; }
 
