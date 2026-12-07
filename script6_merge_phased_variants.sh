@@ -292,7 +292,7 @@ python3 ${MERGE_SCRIPT} \
 echo -ne "*** Phased-variant merge complete! ***\n"
 
 # Compress and index
-# bgzip + tabix index required so script6 (bedtools intersect) can read the file
+# bgzip + tabix index the merged VCF for script7 (bedtools intersect)
 bgzip ${MERGED_VCF%.gz}
 tabix -p vcf ${MERGED_VCF}
 rm -f ${MERGE_SCRIPT}
